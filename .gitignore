@@ -1,2 +1,276 @@
-# Project exclude paths
+# =============================================================================
+# JAVA & MAVEN
+# =============================================================================
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+.m2/
+
+# =============================================================================
+# IDE & EDITOR
+# =============================================================================
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+*.swp
+*.swo
+
+# Eclipse
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+.history/
+
+# NetBeans
+nbproject/
+.nb-gradle/
+nb-configuration.xml
+build/
+
+# Sublime Text
+*.sublime-project
+
+# Vim
+*~
+.*.swp
+.*.swo
+Session.vim
+
+# Emacs
+\#*\#
+.\#*
+
+# =============================================================================
+# BUILD & RUNTIME
+# =============================================================================
 /target/
+/build/
+/dist/
+
+# Gradle
+.gradle/
+gradle/
+gradlew
+gradlew.bat
+
+# =============================================================================
+# OPERATING SYSTEM
+# =============================================================================
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+.idea_modules/
+
+# Linux
+.directory
+
+# =============================================================================
+# LOGS & TEMPORARY FILES
+# =============================================================================
+logs/
+*.log
+*.log.*
+log.txt
+debug.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+*.backup
+*.swp
+*.swo
+*~
+
+# =============================================================================
+# DATABASE & EXTERNAL SERVICES
+# =============================================================================
+
+# H2 Database (for development/testing)
+*.h2.db
+*.h2.db.mv.db
+*.h2.db.trace.db
+*.h2.db.lock.db
+
+# MySQL
+mysql.log
+mysqld.log
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# =============================================================================
+# ENVIRONMENT & CONFIGURATION
+# =============================================================================
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+.env.test
+
+# Local application properties (keep src/main/resources/application.yml)
+application.properties
+application-local.properties
+
+# Gradle properties
+gradle.properties
+
+# =============================================================================
+# CREDENTIALS & SECRETS
+# =============================================================================
+
+# Sensitive information
+*.pem
+*.key
+*.p12
+*.pkcs12
+.ssh/
+credentials.json
+secrets.json
+private_key
+public_key
+
+# =============================================================================
+# TESTING
+# =============================================================================
+
+# Test coverage
+coverage/
+jacoco*/
+*.exec
+target/site/
+
+# JUnit reports
+test-results/
+junit/
+failsafe-reports/
+surefire-reports/
+
+# =============================================================================
+# SPRING BOOT SPECIFIC
+# =============================================================================
+
+# Spring Boot
+spring-boot-devtools.properties
+.springBeans
+.sts4-cache/
+
+# =============================================================================
+# PACKAGE MANAGERS
+# =============================================================================
+
+# npm
+node_modules/
+package-lock.json
+yarn.lock
+.npm/
+.yarn/
+
+# pip
+venv/
+env/
+*.egg-info/
+
+# =============================================================================
+# DOCKER
+# =============================================================================
+
+# Docker override files (keep docker-compose.yml)
+docker-compose.override.yml
+
+# =============================================================================
+# PROJECT SPECIFIC - CLAIMS METRICS SERVICE
+# =============================================================================
+
+# Generated files
+/generated-sources/
+/generated-resources/
+
+# Local development database
+data/
+database/
+
+# IDE generated files
+tags
+.ctags
+
+# =============================================================================
+# BACKUP & ARCHIVE FILES
+# =============================================================================
+
+*.orig
+*.7z
+
+# =============================================================================
+# CI/CD (Optional - uncomment if using)
+# =============================================================================
+
+# GitHub Actions logs
+.github/workflows/*.log
+.github/workflows/*.tmp
+
+# Jenkins
+.jenkins/
+.jenkinsfile.local
+
+# GitLab CI
+.gitlab-ci.local.yml
+
+# =============================================================================
+# NOTE: Keep committed to repository
+# =============================================================================
+# ✅ COMMITTED FILES (DO NOT IGNORE):
+# - src/main/resources/application.yml
+# - src/main/resources/application-test.yml
+# - DATABASE_SETUP.sql
+# - pom.xml
+# - README.md
+# - All source code in src/
+# - Documentation files
